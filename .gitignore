@@ -1,0 +1,6 @@
+venv/
+runtime/state.json
+runtime/*.tmp
+__pycache__/
+*.pyc
+telegram_token.txt
